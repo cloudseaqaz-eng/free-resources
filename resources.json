@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-27",
+  "categories": [
+    {
+      "id": "ai",
+      "name": "AI与模型",
+      "description": "大模型 API、AI 工具额度、Agent 相关服务"
+    },
+    {
+      "id": "cloud",
+      "name": "云服务与算力",
+      "description": "云服务器、GPU/容器、数据库、存储等云基础设施"
+    },
+    {
+      "id": "devtools",
+      "name": "开发工具",
+      "description": "IDE、CI/CD、监控、API 调试等开发工具"
+    },
+    {
+      "id": "design",
+      "name": "设计与媒体",
+      "description": "设计、图片、视频、音频类工具与素材"
+    },
+    {
+      "id": "productivity",
+      "name": "效率办公",
+      "description": "办公、笔记、协作、自动化工具"
+    },
+    {
+      "id": "learning",
+      "name": "学习资源",
+      "description": "课程、书籍、认证、题库等学习资源"
+    },
+    {
+      "id": "other",
+      "name": "其他",
+      "description": "暂不属于以上大类的免费资源"
+    }
+  ],
+  "items": [
+    {
+      "id": "modelscope-amd",
+      "name": "ModelScope × AMD 免费 GPU",
+      "category": "cloud",
+      "tags": [
+        "GPU",
+        "Notebook",
+        "算力积分"
+      ],
+      "value": "魔搭 Notebook 免费 GPU 环境，跑模型、做实验不用自己买卡",
+      "quota": "GPU 24G 共 36 小时 + AMD-GPU 192G 显存共 100 小时；ADP 积分 150（5 分 = 1 小时 Radeon Cloud）",
+      "deadline": "2026-12-31",
+      "url": "https://modelscope.cn",
+      "steps": [
+        "注册/登录魔搭 ModelScope 账号",
+        "进入 AMD 合作活动页，按提示领取 Notebook GPU 额度与 ADP 积分",
+        "打开「我的 Notebook」，新建实例时选择 GPU / AMD-GPU 环境启动",
+        "积分兑换 Radeon Cloud 时长注意：兑换后 30 天内过期，用多少兑多少，别提前全兑",
+        "额外积分：发布 3 篇带「AMD GPU激励计划」标签的文章可再得 375 分，截止 2026-12-31"
+      ],
+      "note": "注册领取截止 2026-12-31 23:59，过期额度作废。"
+    },
+    {
+      "id": "keenable",
+      "name": "Keenable 搜索 API 额度",
+      "category": "ai",
+      "tags": [
+        "搜索API",
+        "Agent"
+      ],
+      "value": "给 AI Agent 用的联网搜索/网页抓取 API，免费额度够个人项目用",
+      "quota": "$400/月，约 10 万次搜索/抓取，按月重置、不结转",
+      "deadline": null,
+      "url": "https://keenable.ai",
+      "steps": [
+        "注册 Keenable 账号",
+        "在控制台创建 API Key",
+        "把 Key 配到你的 Agent/脚本里调用搜索与抓取接口",
+        "额度每月重置，注意别在月底前浪费、也别超额"
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI 免费层",
+      "category": "ai",
+      "tags": [
+        "边缘推理",
+        "语音转写",
+        "文生图"
+      ],
+      "value": "边缘推理免费额度：语音转写、文生图、向量 embedding 都能跑",
+      "quota": "每天 10,000 Neurons（约 Whisper 转写 200+ 分钟 / Flux 生图 170 张量级）",
+      "deadline": null,
+      "url": "https://dash.cloudflare.com",
+      "steps": [
+        "注册 Cloudflare 账号（免费计划即可）",
+        "进入 Workers AI，创建 API Token（需 Workers AI 读写权限）",
+        "按官方文档调用 Whisper / Flux / BGE-M3 等模型接口",
+        "每天 00:00 UTC 重置额度，超了当天就调不动，不会扣费"
+      ]
+    },
+    {
+      "id": "gemini-free",
+      "name": "Gemini API 免费层",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度"
+      ],
+      "value": "Google 大模型免费调用，Flash-Lite 日常问答/批处理够用",
+      "quota": "Flash-Lite 约 500 次/天，Flash 约 20 次/天（以 AI Studio 显示为准）",
+      "deadline": null,
+      "url": "https://aistudio.google.com",
+      "steps": [
+        "打开 Google AI Studio，用 Google 账号登录",
+        "Get API key → 创建 API Key",
+        "不要开通结算（billing），保持免费层",
+        "按官方 SDK/REST 接口调用，注意每日配额重置时间"
+      ],
+      "note": "免费层输入数据可能被用于改进模型，敏感/涉密内容不要发。"
+    },
+    {
+      "id": "neon-postgres",
+      "name": "Neon 免费 PostgreSQL",
+      "category": "cloud",
+      "tags": [
+        "数据库",
+        "PostgreSQL"
+      ],
+      "value": "Serverless Postgres，开发/小项目免费用，分支功能方便测试",
+      "quota": "1GB 存储，免费项目额度内计算自动休眠",
+      "deadline": null,
+      "url": "https://neon.tech",
+      "steps": [
+        "注册 Neon 账号",
+        "新建 Project，选离你近的区域",
+        "复制连接字符串配到应用环境变量（不要写进代码仓库）",
+        "正式生产前评估延迟与额度，必要时迁自有服务器"
+      ]
+    },
+    {
+      "id": "altare",
+      "name": "Altare 免费容器",
+      "category": "cloud",
+      "tags": [
+        "容器",
+        "服务器"
+      ],
+      "value": "免费容器实例，可跑小服务/脚本，适合临时测试",
+      "quota": "免费池 4GiB 内存 / 125% CPU / 15GiB 存储 / 1 个 app",
+      "deadline": null,
+      "url": "https://altare.global",
+      "steps": [
+        "注册 Altare 账号",
+        "创建 app，选择镜像与规格（免费池内）",
+        "SSH 登录部署你的服务"
+      ],
+      "note": "免费实例不稳定、规格可能被回收，只适合测试，勿放生产、勿存重要数据。"
+    },
+    {
+      "id": "capcut-credits",
+      "name": "CapCut 剪映 30,000 Credits",
+      "category": "design",
+      "tags": [
+        "视频剪辑",
+        "AI点数"
+      ],
+      "value": "剪映 AI 功能点数，做视频素材/口播可用",
+      "quota": "30,000 credits",
+      "deadline": "2027-02-20",
+      "pending": true,
+      "url": "https://www.capcut.com",
+      "steps": [
+        "在截止前到 CapCut 活动页申请（2027-02-20 前）",
+        "按活动要求完成任务/投稿（成片截止约 2027-03-05）",
+        "Credits 到账后在剪映 AI 功能里使用"
+      ],
+      "note": "待领取：活动规则以官网公告为准，申请前先看清任务要求。"
+    }
+  ]
+}
