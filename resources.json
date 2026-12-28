@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "categories": [
     {
       "id": "ai",
@@ -129,7 +129,7 @@
         "PostgreSQL"
       ],
       "value": "Serverless Postgres，开发/小项目免费用，分支功能方便测试",
-      "quota": "1GB 存储，免费项目额度内计算自动休眠",
+      "quota": "免费层：100 个项目，每项目 100 CU-hours/月、1GB Postgres 存储（全账号上限 20GB）、5GB 出流量/月，无时间限制、无需绑卡",
       "deadline": null,
       "url": "https://neon.tech",
       "steps": [
@@ -170,13 +170,173 @@
       "quota": "30,000 credits",
       "deadline": "2027-02-20",
       "pending": true,
-      "url": "https://www.capcut.com",
+      "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
       "steps": [
-        "在截止前到 CapCut 活动页申请（2027-02-20 前）",
-        "按活动要求完成任务/投稿（成片截止约 2027-03-05）",
-        "Credits 到账后在剪映 AI 功能里使用"
+        "在 ADC 官方活动页注册参赛账号，类别选 AI Filmmaking - CapCut AI（免费参赛，限 18 岁以上非学生）",
+        "开始创作前提交 30,000 credits 申请表（填 CapCut UID 与 ADC 账号 ID），申请截止 2027-02-20（GMT-5），官方称 2–3 个工作日到账",
+        "用 CapCut Video Studio 完成至少 1 分钟、60% 以上在 CapCut 内制作的作品，最终投稿截止 2027-03-05（GMT-5）"
       ],
-      "note": "待领取：活动规则以官网公告为准，申请前先看清任务要求。"
+      "note": "待领取：参赛者支援额度，非无条件赠送；规则以 ADC 官方活动页为准。"
+    },
+    {
+      "id": "qiniu-conatus",
+      "name": "七牛云 Conatus 每日免费 Token",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度",
+        "限时活动"
+      ],
+      "value": "限时免费融合模型 qiniu/conatus-free，1M 上下文、128K 最大输出，支持工具调用与图像理解",
+      "quota": "实名认证后每日 1 亿 Token（输入+输出，缓存输入也计）；单笔充值 >100 元到账后每日 10 亿；每日 00:00 重置、不结转",
+      "deadline": "2026-12-31",
+      "url": "https://news.qiniu.com/articles/qiniu-conatus-free-1b-tokens-quota-guide",
+      "steps": [
+        "登录七牛云并完成实名认证（未认证不可调用）",
+        "在控制台 AI 大模型推理 / API Key 页面创建密钥",
+        "用模型 ID qiniu/conatus-free 按官方文档调用，控制台可查已用/剩余"
+      ],
+      "note": "活动至 2026-12-31 23:59（北京时间）停调；额度用尽直接拒绝请求，不自动转付费、不扣余额。普通用户每日 1 亿已足够，别为升档充值。"
+    },
+    {
+      "id": "tencent-tokenhub",
+      "name": "腾讯云 TokenHub 新人免费体验包",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度",
+        "新人礼包"
+      ],
+      "value": "腾讯云大模型服务平台新人额度，多款语言/多模态模型可免费试调用",
+      "quota": "支持的模型每模型 100 万 Tokens 免费体验额度（以模型广场展示为准），每个主账号每模型限领一次，领取后有效期 1 年；部分 3D 模型另有 500 积分",
+      "deadline": "2026-12-31",
+      "url": "https://cloud.tencent.com/developer/article/2818604",
+      "steps": [
+        "登录腾讯云，进入大模型服务平台 TokenHub 控制台",
+        "在模型广场点「新用户福利免费体验」，勾选要用的模型后立即领取（只勾近期会用的）",
+        "创建 API Key 按官方文档调用，先扣免费额度"
+      ],
+      "note": "2026-12-31 是领取截止，不是额度过期日；已领额度有效期 1 年。"
+    },
+    {
+      "id": "scnet-maas",
+      "name": "国家超算互联网 SCNet MaaS 新客额度",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度",
+        "新人礼包"
+      ],
+      "value": "新用户注册即领大模型 Token，GLM-5.3-Flash、1024K 上下文",
+      "quota": "新客免费 1000 万 Token，实时到账、到账后 30 天有效，每账号限领 1 次、总量有限",
+      "deadline": "2026-12-31",
+      "url": "https://www.scnet.cn/home/subject/maas/index.html",
+      "steps": [
+        "在活动期首次注册 SCNet 账号（手机号注册并完成实名认证）",
+        "在 MaaS 活动页领取新客 1000 万 Token 并创建 API Key",
+        "30 天内用完，注意用量上限"
+      ],
+      "note": "赠送额度用完后可能自动扣现金余额：账户别留大额余额，或给 Key 设用量上限。"
+    },
+    {
+      "id": "huawei-codearts",
+      "name": "华为云码道 CodeArts 积分",
+      "category": "devtools",
+      "tags": [
+        "AI编程",
+        "积分",
+        "学生认证"
+      ],
+      "value": "华为云代码智能体积分，可抵模型调用，写代码用",
+      "quota": "新用户注册得 300 积分（发放后 30 天有效）；在校大学生完成学生认证得 4000 积分（发放后 90 天有效）",
+      "deadline": "2026-12-31",
+      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0003.html",
+      "steps": [
+        "注册华为云账号并开通码道 CodeArts 代码智能体，升级到积分计费模式",
+        "新用户积分自动发放，注意 30 天有效期",
+        "学生：在码道 IDE/插件或控制台「限时福利/活动福利」里完成学生认证，审核通过领 4000 积分"
+      ],
+      "note": "活动结束时间 2026-12-31 00:00（北京时间），即 12 月 30 日是最后一个完整领取日。"
+    },
+    {
+      "id": "aliyun-bailian",
+      "name": "阿里云百炼新人免费额度",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度",
+        "新人礼包"
+      ],
+      "value": "首次开通百炼自动发放多款模型免费额度，千问等模型可先免费试",
+      "quota": "每个模型独立免费额度，通常 100 万 Token/模型（以控制台显示为准），有效期 90 天，仅华北 2（北京）地域",
+      "deadline": null,
+      "url": "https://help.aliyun.com/en/model-studio/new-free-quota",
+      "steps": [
+        "开通阿里云百炼（Model Studio），完成实名认证",
+        "额度自动发放（可能延迟，最长约 2 小时），在控制台查看各模型剩余额度",
+        "创建 API Key 调用，实时推理自动先扣免费额度"
+      ],
+      "note": "不同模型额度不互通、不合并；90 天从开通/模型发布/申请通过三者较晚者起算。已下架模型的额度新用户不再发放。"
+    },
+    {
+      "id": "openrouter-free",
+      "name": "OpenRouter 免费模型",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度",
+        "免费模型"
+      ],
+      "value": "一个 Key 调用多款带 :free 后缀的免费模型，名单轮换",
+      "quota": "免费模型 20 次/分钟、50 次/天；账号累计买过 $10 credits 后升至 1000 次/天（失败请求也计数）",
+      "deadline": null,
+      "url": "https://openrouter.ai/collections/free-models",
+      "steps": [
+        "注册 OpenRouter 账号并创建 API Key",
+        "在免费模型列表选 ID 以 :free 结尾的模型调用",
+        "注意每日 50 次上限，失败重试也消耗次数"
+      ],
+      "note": "免费模型名单会轮换，接入前先确认模型仍在架。"
+    },
+    {
+      "id": "supabase-free",
+      "name": "Supabase 免费层",
+      "category": "cloud",
+      "tags": [
+        "数据库",
+        "PostgreSQL",
+        "后端服务"
+      ],
+      "value": "托管 Postgres + Auth + Storage + Edge Functions 一体化后端，个人项目够用",
+      "quota": "2 个活跃项目；每项目 500MB 数据库、1GB 文件存储、5GB 出流量（+5GB 缓存出流量）、Auth 50,000 月活",
+      "deadline": null,
+      "url": "https://supabase.com/pricing",
+      "steps": [
+        "注册 Supabase 账号，新建 Free 项目",
+        "在项目设置里拿连接字符串/API Key，配到应用环境变量（不要写进代码仓库）",
+        "留意活跃度，避免项目被暂停"
+      ],
+      "note": "免费项目 1 周无活动会被暂停，可手动恢复；重要数据自己备份。"
+    },
+    {
+      "id": "vercel-hobby",
+      "name": "Vercel Hobby 免费层",
+      "category": "cloud",
+      "tags": [
+        "网站托管",
+        "Serverless",
+        "前端部署"
+      ],
+      "value": "前端/全栈应用免费部署，Git 推送自动构建、全球 CDN、预览部署",
+      "quota": "每月 100GB Fast Data Transfer、100 万 CDN 请求、100 万 Function 调用、4 小时 Active CPU（以官网定价页为准）",
+      "deadline": null,
+      "url": "https://vercel.com/pricing",
+      "steps": [
+        "注册 Vercel 账号，导入 Git 仓库或用 CLI 部署",
+        "在项目设置里配环境变量与自定义域名",
+        "在用量页盯每月额度，超限会暂停相关功能"
+      ],
+      "note": "Hobby 仅限个人非商业用途，商用需升级 Pro；Hobby 不能加购用量。"
     }
   ]
 }
