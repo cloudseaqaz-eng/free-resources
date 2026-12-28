@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "categories": [
     {
       "id": "ai",
@@ -337,6 +337,27 @@
         "在用量页盯每月额度，超限会暂停相关功能"
       ],
       "note": "Hobby 仅限个人非商业用途，商用需升级 Pro；Hobby 不能加购用量。"
+    },
+    {
+      "id": "lightvela",
+      "name": "LightVela 云端 Agent 免费试用",
+      "category": "ai",
+      "tags": [
+        "云端Agent",
+        "云电脑",
+        "AI积分"
+      ],
+      "value": "腾讯 LightVela 常驻云端 AI 助手，24/7 跑定时任务、盯行情/动态、搭网站工作台",
+      "quota": "新用户首单 1 个月免费（原价 $10/月）：云电脑 2核/8GB/50GB + 4,500 AI 积分 + 5 个 Bot",
+      "deadline": null,
+      "url": "https://lightvela.ai/subscribe",
+      "steps": [
+        "打开 lightvela.ai 注册/登录账号",
+        "进入订阅页选择 Launch 套餐（First order: 1 month free，$0.00/月）下单激活",
+        "激活后云电脑与 4,500 AI 积分到账，创建 Bot 即可下指令跑定时任务",
+        "邀请好友注册并激活，双方各得 500 AI 积分，邀请奖励无上限"
+      ],
+      "note": "免费期 1 个月，到期 Launch $10/月；积分有效期 1 个月过期作废，当月用完。下单时确认是否绑支付方式/自动续费。"
     }
   ]
 }
