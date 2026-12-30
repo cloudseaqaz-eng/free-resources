@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "categories": [
     {
       "id": "ai",
@@ -442,6 +442,46 @@
         "在日历记下免费期结束时间，不续费提前取消"
       ],
       "note": "领取截止 2026-12-31；必须绑支付方式，免费年结束后按原价自动续费，不取消会扣款。香港、澳门等地不在 Plus 免费范围内，以官网按地区显示为准。SheerID 审核可能要几天，别拖到最后一天。"
+    },
+    {
+      "id": "replit-pro-holiday",
+      "name": "Replit Pro 免费 2 个月",
+      "category": "devtools",
+      "tags": [
+        "AI编程",
+        "限时活动",
+        "企业邮箱"
+      ],
+      "value": "Replit Pro 含最多 15 名 builder、10 个并行 Agent 任务、Workspace 积分池可结转下月",
+      "quota": "新用户免费 2 个月 Replit Pro，免绑卡；从邮箱验证通过时起算，每人限 1 次",
+      "deadline": "2026-12-31",
+      "url": "https://replit.com/holiday-promo-2026",
+      "steps": [
+        "打开官方活动页，点 Claim two free months",
+        "用符合资格的企业域名邮箱注册新账号（个人邮箱、已绑定付费订阅的邮箱不符合）",
+        "完成邮箱验证，2 个月 Pro 从验证时开始计算"
+      ],
+      "note": "活动期 2026-12-10 至 2026-12-31 23:59 PST；企业域名是否符合资格由 Replit 判定。遵守所在公司邮箱使用政策。"
+    },
+    {
+      "id": "volcengine-ark-collaboration",
+      "name": "火山方舟协作奖励计划二期",
+      "category": "ai",
+      "tags": [
+        "大模型",
+        "API额度",
+        "每日领取"
+      ],
+      "value": "火山方舟（豆包等模型）协作奖励，免费领取推理 Token",
+      "quota": "官网产品页标注：免费每日领取，单模型最高 500 万 Tokens",
+      "deadline": null,
+      "url": "https://www.volcengine.com/product/ark",
+      "steps": [
+        "注册火山引擎账号并完成实名认证",
+        "进入火山方舟控制台，打开协作奖励计划二期活动页",
+        "按活动页任务/领取条件领取当日额度，确认适用模型后再调用"
+      ],
+      "note": "具体任务、适用模型与有效期以控制台活动页为准；领取前先确认额度抵扣范围，避免超额转按量付费。"
     }
   ]
 }
