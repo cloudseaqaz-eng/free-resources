@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "categories": [
     {
       "id": "ai",
@@ -189,14 +189,14 @@
       ],
       "value": "限时免费融合模型 qiniu/conatus-free，1M 上下文、128K 最大输出，支持工具调用与图像理解",
       "quota": "实名认证后每日 1 亿 Token（输入+输出，缓存输入也计）；单笔充值 >100 元到账后每日 10 亿；每日 00:00 重置、不结转",
-      "deadline": "2026-12-31",
-      "url": "https://news.qiniu.com/articles/qiniu-conatus-free-1b-tokens-quota-guide",
+      "deadline": "2027-01-31",
+      "url": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "steps": [
         "登录七牛云并完成实名认证（未认证不可调用）",
         "在控制台 AI 大模型推理 / API Key 页面创建密钥",
         "用模型 ID qiniu/conatus-free 按官方文档调用，控制台可查已用/剩余"
       ],
-      "note": "活动至 2026-12-31 23:59（北京时间）停调；额度用尽直接拒绝请求，不自动转付费、不扣余额。普通用户每日 1 亿已足够，别为升档充值。"
+      "note": "官方活动页已延期：活动至 2027-01-31 23:59（北京时间）停调（原定 2026-12-31）；额度用尽直接拒绝请求，不自动转付费、不扣余额。普通用户每日 1 亿已足够，别为升档充值。"
     },
     {
       "id": "tencent-tokenhub",
@@ -482,6 +482,87 @@
         "按活动页任务/领取条件领取当日额度，确认适用模型后再调用"
       ],
       "note": "具体任务、适用模型与有效期以控制台活动页为准；领取前先确认额度抵扣范围，避免超额转按量付费。"
+    },
+    {
+      "id": "sakana-code-credits",
+      "name": "Sakana Code 上线赠 $10 额度",
+      "category": "devtools",
+      "tags": [
+        "AI编程",
+        "API额度",
+        "限时活动"
+      ],
+      "value": "Sakana 编码 Agent 上线活动，登录即赠 API 额度试用 Fugu Max 等模型",
+      "quota": "$10 credits，每账号限 1 次，先到先得（先着 5,000 个账号）；额度自发放起 1 个月有效",
+      "deadline": "2027-01-31",
+      "url": "https://sakana.ai/code/",
+      "steps": [
+        "下载 Sakana Code 桌面应用（macOS）或 CLI（macOS/Linux），应用与 CLI 本身免费",
+        "在 Sakana Code 内用 Sakana API Platform 账号登录（新老账号均可）",
+        "满足官方条件后 $10 额度自动入账，在 console.sakana.ai 账户余额查看",
+        "额度 1 个月内用完，模型用量超出部分按量付费"
+      ],
+      "note": "活动期 2026-12-15 至 2027-01-31 23:59（日本时间），满 5,000 个账号提前结束；资格由 Sakana AI 判定。"
+    },
+    {
+      "id": "hyperset-december-pass",
+      "name": "Hyperset December Build Pass 免费 100 Credits",
+      "category": "devtools",
+      "tags": [
+        "AI编程",
+        "限时活动",
+        "免绑卡"
+      ],
+      "value": "Hyperset 限时免费开放 + 托管推理额度，可自带模型 Key（BYOK）",
+      "quota": "免费使用至 2027-01-03 23:59 UTC + 100 hosted credits（每账号 1 次，免绑卡、不自动转付费）",
+      "deadline": "2027-01-03",
+      "url": "https://hypersetai.com/december",
+      "steps": [
+        "注册 Hyperset 账号（新老账号均适用，当前 macOS 版可用）",
+        "首次使用自己拥有的 workspace 时 100 credits 自动发放",
+        "额度用完可继续用自带 API Key 或终端 Agent 至截止日"
+      ],
+      "note": "统一截止：2027-01-03 23:59 UTC 后免费访问与未用完的促销额度同时失效，不结转；Windows/Linux 版 2027-01-12 才发布，不在免费期内。"
+    },
+    {
+      "id": "zapier-mcp-free",
+      "name": "Zapier MCP 限时免费（不耗任务数）",
+      "category": "productivity",
+      "tags": [
+        "自动化",
+        "MCP",
+        "限时活动"
+      ],
+      "value": "把 AI Agent 接入 Zapier 的 10,000+ 应用，活动期内调用不扣任务额度",
+      "quota": "2027-01-05 12:00 ET 前成功的 MCP 工具调用消耗 0 tasks（免费计划也可参加，免绑卡）",
+      "deadline": "2027-01-05",
+      "url": "https://zapier.com/mcp",
+      "steps": [
+        "注册 Zapier 账号（Free 计划即可）",
+        "在 mcp.zapier.com 创建 MCP server 并连接你的 AI Agent/客户端",
+        "配置要开放的应用与动作，活动期内调用不扣 tasks"
+      ],
+      "note": "2027-01-05 12:00 ET 起每次成功调用恢复扣 1 task；失败调用不扣。授权应用前确认 Agent 能触及的数据范围。"
+    },
+    {
+      "id": "pixso-education",
+      "name": "Pixso 教育版免费 1 年团队版",
+      "category": "design",
+      "tags": [
+        "UI设计",
+        "学生认证",
+        "教师"
+      ],
+      "value": "在校学生/在职教师认证后免费开团队版，项目/文件/页面数不限",
+      "quota": "本人账号 1 个团队版席位，有效期 1 年（团队项目、文件、页面数不设上限）",
+      "deadline": null,
+      "url": "https://pixso.cn/education-application/",
+      "steps": [
+        "登录准备长期使用的 Pixso 账号",
+        "进入教育版申请页，按提示填写信息并完成教育身份认证（学生/教师本人）",
+        "认证通过后团队版开通在本人账号，记下 1 年到期时间"
+      ],
+      "note": "仅限申请人本人 1 个席位，不能为班级/学生批量开通；每位师生用本人账号单独申请。"
     }
   ]
 }
