@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "categories": [
     {
       "id": "ai",
@@ -229,14 +229,14 @@
       ],
       "value": "新用户注册即领大模型 Token，GLM-5.3-Flash、1024K 上下文",
       "quota": "新客免费 1000 万 Token，实时到账、到账后 30 天有效，每账号限领 1 次、总量有限",
-      "deadline": "2026-12-31",
+      "deadline": "2027-02-28",
       "url": "https://www.scnet.cn/home/subject/maas/index.html",
       "steps": [
         "在活动期首次注册 SCNet 账号（手机号注册并完成实名认证）",
         "在 MaaS 活动页领取新客 1000 万 Token 并创建 API Key",
         "30 天内用完，注意用量上限"
       ],
-      "note": "赠送额度用完后可能自动扣现金余额：账户别留大额余额，或给 Key 设用量上限。"
+      "note": "活动期 2026-08-13 至 2027-02-28 23:59（官网活动页）；赠送额度用完后自动扣现金余额：账户别留大额余额，或给 Key 设用量上限。领后 30 天内用完，建议挑能用满的时段再注册领取。"
     },
     {
       "id": "huawei-codearts",
@@ -369,16 +369,17 @@
         "限时活动"
       ],
       "value": "给小程序开发者的官方扶持：大额 Token + 生图额度 + 云开发环境，做小程序 AI 功能直接抵扣",
-      "quota": "二期（2026-07-01~2026-12-31 报名）：10 亿 Token + 10 万张生图额度，申请成功起 6 个月有效；无云开发环境另得 6 个月个人版环境，已有非体验环境得 120 元云开发代金券",
-      "deadline": "2026-12-31",
+      "quota": "三期（2027-01-01~2027-06-30 报名）：10 亿文本 Token + 10 万张生图额度 + 14 亿视频模型 Token（pixverse-video-v7，需在计划页单独领取、不自动发放），申请成功起 6 个月有效；无云开发环境另得 6 个月个人版环境，已有非体验环境得 120 元云开发代金券",
+      "deadline": "2027-06-30",
       "url": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
       "steps": [
         "注册/登录小程序账号（一个小程序账号只能参加一次，个人主体也可）",
         "微信公众平台左侧「行业能力 → 小程序成长计划」报名；小游戏走「功能 → 游戏能力地图 → 研发能力 → AI 成长计划」",
         "按提示关联腾讯云账号、选择微信云开发环境（领后不支持换腾讯云账号/环境，选前想清楚）",
-        "在小程序基础库、云函数/云托管或云开发控制台调用模型，额度自动抵扣；用量在云开发控制台「AI 模型用量」查看"
+        "在小程序基础库、云函数/云托管或云开发控制台调用模型，额度自动抵扣；用量在云开发控制台「AI 模型用量」查看",
+        "三期视频额度（14 亿 Token）在小程序成长计划页单独领取，不随 AI 资源包自动发放"
       ],
-      "note": "不是通用 API Key：2026-12-24 起来源治理，额度只能在小程序基础库、小程序调用的云函数/云托管、云开发控制台三类来源使用，外部脚本/AI 工具调用不扣免费额度。报名截止 2026-12-31，领后约可用到 2027 年 6 月下旬。"
+      "note": "不是通用 API Key：额度只能在小程序基础库、小程序调用的云函数/云托管、云开发控制台三类来源使用，外部脚本/AI 工具调用不扣免费额度。单次文本调用输入超 50k Token 触发风控停服。已参加过一/二期的小程序账号不能再领三期；报名截止 2027-06-30。"
     },
     {
       "id": "baidu-qianfan",
@@ -563,6 +564,85 @@
         "认证通过后团队版开通在本人账号，记下 1 年到期时间"
       ],
       "note": "仅限申请人本人 1 个席位，不能为班级/学生批量开通；每位师生用本人账号单独申请。"
+    },
+    {
+      "id": "devin-chatgpt-credit",
+      "name": "Devin Free with ChatGPT $200 云端额度",
+      "category": "devtools",
+      "tags": [
+        "AI编程",
+        "限时活动",
+        "免绑卡"
+      ],
+      "value": "绑定付费 ChatGPT 计划领 Devin Cloud 机器时长额度，跑云端编码 Agent",
+      "quota": "一次性 $200 Devin Cloud credit（Standard Linux 机器时长）+ Devin Bots 访问；自兑换起 30 天有效，免绑卡，名额有限",
+      "deadline": "2027-01-03",
+      "url": "https://docs.devin.ai/admin/billing/chatgpt",
+      "steps": [
+        "打开 app.devin.ai/chatgpt，注册/登录个人 Devin Free 账号（新老均可）",
+        "连接付费 ChatGPT 计划（Go/Plus/Pro/Business，需开启 sharing；Free 与 Enterprise 不支持）",
+        "连接 GitHub 账号并在 2027-01-03 前完成领取（仅在 Settings 里连 ChatGPT 不发额度）"
+      ],
+      "note": "$200 只抵 Devin Cloud 用量（主要是机器时长），不抵非 GPT 模型、Devin Review、本地 Desktop/CLI；GPT 模型用量走你的 ChatGPT 计划。额度用完/到期后会话停止、账号保持 Free 不扣费。"
+    },
+    {
+      "id": "render-holiday-credits",
+      "name": "Render 新年 $15 云额度",
+      "category": "cloud",
+      "tags": [
+        "网站托管",
+        "云额度",
+        "限时活动"
+      ],
+      "value": "Render 工作区账单抵扣：Web 服务、Postgres、Sandboxes、Workflows、带宽都能抵",
+      "quota": "$15 Render credits，每人限兑 1 次，总兑换名额有限；兑换后 2 个月过期",
+      "deadline": "2027-01-02",
+      "url": "https://render.com/blog/git-push-into-2027",
+      "steps": [
+        "打开 Render Dashboard，新建工作区或切换到免费层工作区",
+        "左侧 Billing 添加支付方式（没有则先绑）",
+        "在 Credit Balance 输入 GITPUSH2027 并 Apply"
+      ],
+      "note": "领取截止 2027-01-02 23:59 PT（北京时间 2027-01-03 15:59）；必须绑支付方式，超出 $15 或额度过期后的用量自动扣款，记得及时删付费服务。"
+    },
+    {
+      "id": "fireworks-free-training",
+      "name": "Fireworks AI 免费模型训练（至 1 月 7 日）",
+      "category": "ai",
+      "tags": [
+        "模型微调",
+        "GPU",
+        "限时活动"
+      ],
+      "value": "Serverless LoRA 训练免费跑，不用自己租 GPU 微调开源模型",
+      "quota": "Inkling 2 Small 与 GLM-5.3-Flash 免费训练至 2027-01-07，每账号每模型同时 1 个免费 run；训练与 run 内采样 $0",
+      "deadline": "2027-01-07",
+      "url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+      "steps": [
+        "注册 Fireworks AI 账号并创建 API Key",
+        "安装/更新 Training SDK 至 1.2.44 或更高",
+        "按官方 cookbook 选 GLM-5.3-Flash 或 Inkling 2 Small 以免费层提交训练任务"
+      ],
+      "note": "免费只覆盖训练（含 run 期间采样），部署推理、评估、常规 API 调用按量付费；免费 run 用闲置容量，可能排在付费任务后。官方未写 1 月 7 日具体截止时刻。"
+    },
+    {
+      "id": "deepl-api-developer",
+      "name": "DeepL API Developer 免费 100 万字符",
+      "category": "ai",
+      "tags": [
+        "翻译API",
+        "API额度"
+      ],
+      "value": "DeepL 翻译 API 一次性免费额度，接入应用/脚本做多语言翻译",
+      "quota": "累计 1,000,000 字符（一次性，不按月重置）；用完需升级 Growth 才能继续",
+      "deadline": null,
+      "url": "https://support.deepl.com/hc/en-us/articles/360020685720-Usage-count-and-billing-in-DeepL-API",
+      "steps": [
+        "在 DeepL 官网 API 定价页注册 Developer 计划",
+        "在账号 API Keys 页面创建/复制 API Key，配到应用环境变量（不要写进代码仓库）",
+        "按官方文档调用翻译接口，在用量页盯累计字符"
+      ],
+      "note": "不是每月 100 万：旧 API Free（50 万/月）已停售新购。Word/PowerPoint/Excel/PDF 文件翻译每文件最低按 50,000 字符计，先拿纯文本试。"
     }
   ]
 }
