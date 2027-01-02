@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "categories": [
     {
       "id": "ai",
@@ -515,15 +515,15 @@
         "免绑卡"
       ],
       "value": "Hyperset 限时免费开放 + 托管推理额度，可自带模型 Key（BYOK）",
-      "quota": "免费使用至 2027-01-03 23:59 UTC + 100 hosted credits（每账号 1 次，免绑卡、不自动转付费）",
-      "deadline": "2027-01-03",
+      "quota": "免费使用至 2027-01-09 23:59 UTC（官方已从 1 月 3 日延期）+ 100 hosted credits（每账号 1 次，免绑卡、不自动转付费）",
+      "deadline": "2027-01-09",
       "url": "https://hypersetai.com/december",
       "steps": [
         "注册 Hyperset 账号（新老账号均适用，当前 macOS 版可用）",
         "首次使用自己拥有的 workspace 时 100 credits 自动发放",
         "额度用完可继续用自带 API Key 或终端 Agent 至截止日"
       ],
-      "note": "统一截止：2027-01-03 23:59 UTC 后免费访问与未用完的促销额度同时失效，不结转；Windows/Linux 版 2027-01-12 才发布，不在免费期内。"
+      "note": "官方活动页 2027-01-02 复核：免费访问延期至 2027-01-09 23:59 UTC，之后需订阅（含自带 Key 模式），无永久免费层；Windows/Linux 版 2027-01-12 才发布，不在免费期内。100 credits 到期以账号内显示为准。"
     },
     {
       "id": "zapier-mcp-free",
@@ -643,6 +643,66 @@
         "按官方文档调用翻译接口，在用量页盯累计字符"
       ],
       "note": "不是每月 100 万：旧 API Free（50 万/月）已停售新购。Word/PowerPoint/Excel/PDF 文件翻译每文件最低按 50,000 字符计，先拿纯文本试。"
+    },
+    {
+      "id": "zcode-newyear-glm54",
+      "name": "ZCode 跨年 1 亿 GLM-5.4 Token",
+      "category": "devtools",
+      "tags": [
+        "AI编程",
+        "限时活动",
+        "客户端额度"
+      ],
+      "value": "智谱 ZCode 跨年礼包，旗舰模型 GLM-5.4 额度在客户端内跑编码任务",
+      "quota": "1 亿 GLM-5.4 Token，每账号每设备限领 1 次、限量先到先得；2026-12-31 23:00（北京时间）起可用，2027-01-04 09:00 清零",
+      "deadline": "2027-01-04",
+      "url": "https://zcode.z.ai",
+      "steps": [
+        "下载或更新到最新版官方 ZCode 客户端并登录账号",
+        "在客户端自动弹出的跨年礼包窗领取（无弹窗即名额已发完或不符合资格）",
+        "设置 → 模型设置把供应商切到 Start Plan，再选 GLM-5.4 跑任务，不切供应商扣不到这份额度"
+      ],
+      "note": "仅 ZCode 客户端内 Start Plan 使用，不是通用 API 额度，不能转到其他工具；过期清零不结转。领取以客户端弹窗实际显示为准。"
+    },
+    {
+      "id": "perplexity-computer-github",
+      "name": "Perplexity Computer GitHub 验证送额度",
+      "category": "ai",
+      "tags": [
+        "AI Agent",
+        "限时活动",
+        "GitHub验证"
+      ],
+      "value": "验证 GitHub 账号领 Perplexity Computer 任务型 Agent 额度，免费账号也可领",
+      "quota": "免费账号 $25（2,500 credits，仅 Light 模式）；Pro/Max $50（5,000 credits）",
+      "deadline": "2027-01-31",
+      "url": "https://perplexity.ai/auth/computer/github-trial",
+      "steps": [
+        "打开官方 GitHub 验证页，登录要领额度的 Perplexity 账号",
+        "授权读取 GitHub 基本公开资料（不读仓库/私有数据），GitHub 账号需满 90 天",
+        "每个 GitHub 账号只能绑 1 个 Perplexity 账号；到账后在用量页确认额度与到期日"
+      ],
+      "note": "官方 2026-12-31 公告：活动至 2027-01-31，未公布具体截止时刻与额度到期规则；是 Computer 额度不是 API 额度。关闭自动充值，避免用完后自动扣款。"
+    },
+    {
+      "id": "google-vids-25-free",
+      "name": "Google Vids 免费 25 支 AI 视频",
+      "category": "design",
+      "tags": [
+        "AI视频",
+        "限时活动",
+        "免绑卡"
+      ],
+      "value": "Google Vids 季节活动：AI 视频生成额度从每月 4 支临时提到 25 支",
+      "quota": "2027-01-31 前最多免费生成 25 支 AI 视频（Omni 2.1 Flash 视频 + Lyria 3.5 音乐），个人 Google 账号与 Workspace 账号均可",
+      "deadline": "2027-01-31",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "steps": [
+        "电脑浏览器打开 vids.new，用 Google 账号登录",
+        "选择创建 AI 视频，用文本提示或上传照片生成",
+        "1 月 31 日前用完额度并导出成品，活动后恢复常规免费额度"
+      ],
+      "note": "官方公告未写明 25 支是活动期总量还是每月额度，按总量规划更稳妥；生成内容的使用范围以 Vids 帮助页条款为准。"
     }
   ]
 }
